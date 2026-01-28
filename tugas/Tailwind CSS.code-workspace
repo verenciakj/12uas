@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "Tailwind CSS",
+			"path": "../../Tailwind CSS"
+		},
+		{
+			"name": "WEEK 13-3",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "WEEK 13-3"
+	}
+}
